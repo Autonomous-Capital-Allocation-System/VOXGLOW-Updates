@@ -1,5 +1,9 @@
 # VoxGlow release notes
 
+## 1.0.0 (2026-10-18)
+
+First full release. Code-signed installers (Windows Authenticode; macOS Developer ID + notarized), stronger CLEAN/SMOOTH/BODY/FORWARD/AIR with a new INTENSITY master, CLEANED / JUNK ONLY / ENHANCE ONLY / A/B ORIGINAL listening modes, license activation with a free trial, updates that download and install from inside the plug-in, and a new 1.0 user guide.
+
 ## 0.1.2 - Windows installer fix
 
 - Fixes Windows Setup error 183 ("Cannot create a file when that file already exists") when an older,
